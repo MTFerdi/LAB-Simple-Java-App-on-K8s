@@ -1,0 +1,13 @@
+# Java
+*.class
+*.jar
+*.log
+# IDE
+.vscode/
+.idea/
+# OS
+.DS_Store
+# Docker
+*.tar
+# Kubernetes
+*.yaml~
